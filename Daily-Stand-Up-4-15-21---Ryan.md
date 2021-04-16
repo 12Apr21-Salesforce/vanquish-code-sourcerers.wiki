@@ -1,1 +1,0 @@
-I worked on my ERD and am mostly complete. I also worked on my SF knowledge via exercises, and TH. I will continue to work through TH and start to build out my ORG today.
