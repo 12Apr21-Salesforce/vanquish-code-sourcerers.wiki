@@ -1,0 +1,1 @@
+Everyone: We all worked on finishing up our projects and studying for QC today. No current roadblocks except for lack of RAM space for QC.
